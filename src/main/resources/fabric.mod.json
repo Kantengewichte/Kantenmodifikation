@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "kantenmodifikation",
+	"version": "${version}",
+	"name": "Kantenmodifikation",
+	"description": "Kantengewichte",
+	"authors": [
+		"Kantengewichte"
+	],
+	"contact": {
+		"homepage": "https://kantengewichte.de/",
+		"sources": "https://github.com/Kantengewichte/Kantenmodifikation"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/kantenmodifikation/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"de.kantengewichte.kantenmodifikation.Kantenmodifikation"
+		],
+		"client": [
+			"de.kantengewichte.kantenmodifikation.client.KantenmodifikationClient"
+		],
+		"fabric-datagen": [
+			"de.kantengewichte.kantenmodifikation.client.KantenmodifikationDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
